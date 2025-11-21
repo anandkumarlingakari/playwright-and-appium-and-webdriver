@@ -1,0 +1,26 @@
+{
+    "compilerOptions": {
+      //"module": "ESNext",
+      "target": "ESNext",
+      "moduleResolution": "node",
+      "esModuleInterop": true,
+      "skipLibCheck": true,
+      "strict": true,
+      "module": "commonjs",
+    "allowJs": true,
+    "checkJs": false,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "types": ["playwright"]
+    },
+    "include": [
+      "playwright-tests/**/specs/*.js",
+      "playwright-tests", 
+      "playwright.config.js", "wdio.conf.js",
+      
+    ],
+    "exclude": [
+      "node_modules"
+    ]
+  }
+  
